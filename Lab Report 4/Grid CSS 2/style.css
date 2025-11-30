@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 250px);
+  grid-auto-rows: 200px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.box {
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  border: 2px solid #ccc;
+  transition: 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  border-color: #666;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
